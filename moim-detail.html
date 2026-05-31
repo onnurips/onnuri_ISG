@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>부산온누리교회 소모임 상세</title>
+  <meta name="description" content="부산온누리교회 소모임 상세 페이지" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="detail">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">✦</span>
+        <span>
+          <strong>부산온누리교회</strong>
+          <small>취향 소모임</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">목록</a>
+        <a href="#membersSection">참여자</a>
+        <a href="admin.html">관리자</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-hero-wrap">
+      <div class="container">
+        <a class="back-link" href="index.html">← 목록으로 돌아가기</a>
+        <div id="detailHero" class="detail-hero hero-gradient"></div>
+      </div>
+    </section>
+
+    <section class="container detail-layout section-spacing">
+      <article class="panel-card detail-main">
+        <div class="detail-section-head">
+          <span class="section-kicker">ABOUT</span>
+          <h2>모임 소개</h2>
+        </div>
+        <p id="detailDescription"></p>
+        <div class="tag-list" id="detailTags"></div>
+      </article>
+
+      <aside class="detail-side">
+        <div class="panel-card">
+          <div class="detail-section-head">
+            <span class="section-kicker">INFO</span>
+            <h3>운영 정보</h3>
+          </div>
+          <div class="info-list" id="detailInfo"></div>
+          <a id="applyButton" class="btn btn-primary btn-block" target="_blank" rel="noopener">참여 신청하기</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="container section-spacing" id="membersSection">
+      <div class="section-head simple-head">
+        <div>
+          <span class="section-kicker">MEMBERS</span>
+          <h2>현재 참여자 명단</h2>
+          <p>Apps Script 연동 시 승인 상태의 참여자 이름이 자동 반영됩니다.</p>
+        </div>
+      </div>
+      <div class="member-grid" id="memberGrid"></div>
+      <div id="memberEmpty" class="panel-card empty-state hidden">아직 표시된 참여자가 없습니다.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>부산온누리교회 취향 소모임</strong>
+        <p>문의: 사무실 051-702-0101</p>
+      </div>
+      <a class="footer-link" href="index.html">메인으로</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
